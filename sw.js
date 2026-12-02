@@ -1,13 +1,13 @@
 "use strict";
 
-const CACHE_NAME = "turno-b-2027-shell-v2";
+const CACHE_NAME = "turno-b-2027-shell-v3";
 const APP_BASE = new URL("./", self.registration.scope);
 const ASSETS = [
   "./",
   "index.html",
-  "styles.css",
-  "app.js",
-  "manifest.webmanifest",
+  "styles.css?v=2",
+  "app.js?v=2",
+  "manifest.webmanifest?v=2",
   "data/schedule-2027.json",
   "icons/icon-192.png",
   "icons/icon-512.png",
