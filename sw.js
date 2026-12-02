@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_NAME = "turno-b-2027-shell-v1";
+const CACHE_NAME = "turno-b-2027-shell-v2";
 const APP_BASE = new URL("./", self.registration.scope);
 const ASSETS = [
   "./",

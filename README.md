@@ -5,7 +5,7 @@ Aplicação web instalável no ecrã principal, baseada nas capturas do calendá
 ## O que está preparado
 
 - Calendário mensal navegável, com dias clicáveis e resumo anual.
-- Paleta extraída diretamente das capturas originais.
+- Paleta visual alinhada com o calendário Turno A: azul aço, âmbar, lavanda e cinza prata; férias em verde suave, reforço em rosa e feriados com destaque vermelho.
 - Aplicação web progressiva com ícone, manifesto e suporte offline.
 - Horário anual em `data/schedule-2027.json`; os feriados só aparecem onde as imagens mostram `Feriado`.
 - Passos de instalação em `docs/instalacao-web.md`.

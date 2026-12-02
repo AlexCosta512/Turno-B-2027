@@ -82,6 +82,7 @@ function renderCalendar() {
       shift.textContent = SHIFT_LABELS[entry.shift] || entry.shift;
       cell.append(shift);
       if (entry.holiday) {
+        cell.classList.add("has-holiday");
         const holiday = document.createElement("span");
         holiday.className = "holiday-band";
         holiday.textContent = "Feriado";

@@ -1,17 +1,25 @@
 :root {
   color-scheme: light;
-  --header: #47515d;
-  --accent: #01af96;
-  --paper: #f0f0f0;
-  --ink: #16191d;
-  --muted: #9da2a8;
-  --morning: #9bb9df;
-  --afternoon: #4f6d91;
-  --night: #2d3e52;
-  --day-off: #8dc73f;
-  --vacation: #fff79a;
-  --reinforcement: #3bb44a;
-  --holiday: #fef200;
+  --header: #172b4d;
+  --accent: #285883;
+  --today-accent: #ffd166;
+  --paper: #f4f7fb;
+  --ink: #172b4d;
+  --muted: #8c98a4;
+  --morning: #a9c9e5;
+  --afternoon: #e9b75f;
+  --night: #b9aedb;
+  --day-off: #d5dce1;
+  --vacation: #ddf2e3;
+  --reinforcement: #f7dde8;
+  --holiday: #c62828;
+  --holiday-ink: #ffffff;
+  --holiday-morning: #7fafd9;
+  --holiday-afternoon: #d89b39;
+  --holiday-night: #9381c0;
+  --holiday-day-off: #aab4bc;
+  --holiday-vacation: #8cc99e;
+  --holiday-reinforcement: #db8caa;
 }
 
 * { box-sizing: border-box; }
@@ -180,6 +188,12 @@ button { font: inherit; }
 .day-cell.shift-folga { background: var(--day-off); }
 .day-cell.shift-ferias { background: var(--vacation); }
 .day-cell.shift-reforco { background: var(--reinforcement); }
+.day-cell.shift-manha.has-holiday { background: var(--holiday-morning); }
+.day-cell.shift-tarde.has-holiday { background: var(--holiday-afternoon); }
+.day-cell.shift-noite.has-holiday { background: var(--holiday-night); }
+.day-cell.shift-folga.has-holiday { background: var(--holiday-day-off); }
+.day-cell.shift-ferias.has-holiday { background: var(--holiday-vacation); }
+.day-cell.shift-reforco.has-holiday { background: var(--holiday-reinforcement); }
 .day-number { align-self: flex-end; font-size: clamp(.82rem, 4vw, 1.35rem); line-height: 1; }
 .shift-label {
   display: grid;
@@ -198,11 +212,13 @@ button { font: inherit; }
   min-height: 1.55rem;
   margin: .05rem -.2rem -.15rem;
   padding: .13rem .05rem;
+  color: var(--holiday-ink);
   background: var(--holiday);
+  font-weight: 800;
   font-size: clamp(.55rem, 2.65vw, .82rem);
   line-height: 1;
 }
-.today .day-number { color: #111; font-weight: 900; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; }
+.today .day-number { color: var(--ink); font-weight: 900; text-decoration: underline; text-decoration-color: var(--today-accent); text-decoration-thickness: 3px; }
 
 .legend {
   display: flex;
@@ -210,7 +226,7 @@ button { font: inherit; }
   justify-content: center;
   gap: .55rem .9rem;
   padding: 1rem .7rem .85rem;
-  color: #333a42;
+  color: var(--ink);
   font-size: .75rem;
 }
 .legend span, .holiday-summary { display: inline-flex; align-items: center; gap: .35rem; }
@@ -219,9 +235,9 @@ button { font: inherit; }
 .swatch.afternoon { background: var(--afternoon); }
 .swatch.night { background: var(--night); }
 .swatch.day-off { background: var(--day-off); }
-.swatch.vacation { background: var(--vacation); border: 1px solid #ded36d; }
+.swatch.vacation { background: var(--vacation); border: 1px solid #b7d9c0; }
 .swatch.reinforcement { background: var(--reinforcement); }
-.swatch.holiday { background: var(--holiday); border: 1px solid #dfd400; }
+.swatch.holiday { background: var(--holiday); border: 1px solid #9d1f1f; }
 
 .load-status { margin: 1rem; padding: .8rem; color: #7a1e1e; background: #ffe2e2; border-radius: .6rem; }
 .summary-view { padding: 1.2rem 1rem 2rem; }

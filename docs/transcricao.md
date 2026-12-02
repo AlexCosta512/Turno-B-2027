@@ -16,4 +16,4 @@ Feriados assinalados: 15. Total: 365 datas.
 ## Valores usados
 
 - `manha`, `tarde`, `noite`, `folga`, `ferias`, `reforco` (R).
-- A paleta ainda não tem códigos hex. As cores serão extraídas das capturas originais antes de desenhar a interface.
+- A interface usa a paleta do calendário Turno A: manhã azul aço (`#A9C9E5`), tarde âmbar (`#E9B75F`), noite lavanda (`#B9AEDB`), folga cinza prata (`#D5DCE1`), férias verde suave (`#DDF2E3`) e reforço rosa (`#F7DDE8`). Os feriados mantêm o turno com realce mais forte e faixa vermelha.
