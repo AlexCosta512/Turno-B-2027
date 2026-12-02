@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#47515D">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Turno B 2027">
+    <meta name="description" content="Calendário anual do Turno B 2027.">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icons/icon-192.png" sizes="192x192" type="image/png">
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Turno B 2027</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true"><span>TB</span></div>
+          <div class="brand-copy">
+            <p class="eyebrow">CALENDÁRIO ANUAL</p>
+            <h1>Turno B <span>2027</span></h1>
+          </div>
+        </div>
+        <button id="install-button" class="install-button" type="button" aria-label="Instalar no ecrã principal">
+          <span aria-hidden="true">＋</span><span class="install-label">Instalar</span>
+        </button>
+      </header>
+
+      <nav class="view-tabs" aria-label="Vistas do calendário">
+        <button id="month-tab" class="view-tab is-active" type="button">MÊS</button>
+        <span class="tab-year" aria-label="Ano 2027">2027</span>
+        <button id="summary-tab" class="view-tab" type="button">RESUMO</button>
+      </nav>
+
+      <main>
+        <section id="calendar-view" aria-label="Calendário mensal">
+          <div class="month-heading">
+            <button id="previous-month" class="arrow-button" type="button" aria-label="Mês anterior">‹</button>
+            <h2 id="month-title">JANEIRO 2027</h2>
+            <button id="next-month" class="arrow-button" type="button" aria-label="Mês seguinte">›</button>
+          </div>
+          <div class="weekdays" aria-hidden="true">
+            <span>DOM</span><span>SEG</span><span>TER</span><span>QUA</span><span>QUI</span><span>SEX</span><span>SÁB</span>
+          </div>
+          <div id="calendar-grid" class="calendar-grid" role="grid" aria-label="Dias do mês"></div>
+          <p id="load-status" class="load-status" role="status" hidden></p>
+          <section class="legend" aria-label="Legenda dos turnos">
+            <span><i class="swatch morning"></i>Manhã</span>
+            <span><i class="swatch afternoon"></i>Tarde</span>
+            <span><i class="swatch night"></i>Noite</span>
+            <span><i class="swatch day-off"></i>Folga</span>
+            <span><i class="swatch vacation"></i>Férias</span>
+            <span><i class="swatch reinforcement"></i>Reforço</span>
+            <span><i class="swatch holiday"></i>Feriado</span>
+          </section>
+        </section>
+
+        <section id="summary-view" class="summary-view" aria-label="Resumo anual" hidden>
+          <div class="summary-heading">
+            <p class="eyebrow">TURNO B</p>
+            <h2>Resumo de 2027</h2>
+            <p>Contagem dos dias por categoria.</p>
+          </div>
+          <div id="summary-cards" class="summary-cards"></div>
+          <div class="holiday-summary">
+            <span class="swatch holiday" aria-hidden="true"></span>
+            <span><strong id="holiday-count">0</strong> dias marcados como feriado nas imagens</span>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Turno B · 2027</span>
+        <button id="install-help" class="text-button" type="button">Adicionar ao ecrã principal</button>
+      </footer>
+    </div>
+
+    <dialog id="day-dialog" class="day-dialog">
+      <form method="dialog">
+        <button class="dialog-close" aria-label="Fechar">×</button>
+      </form>
+      <p class="eyebrow">DETALHE DO DIA</p>
+      <h2 id="dialog-date"></h2>
+      <p id="dialog-shift" class="dialog-shift"></p>
+      <p id="dialog-holiday" class="dialog-holiday" hidden>Feriado</p>
+    </dialog>
+
+    <dialog id="install-dialog" class="install-dialog">
+      <form method="dialog">
+        <button class="dialog-close" aria-label="Fechar">×</button>
+      </form>
+      <p class="eyebrow">ACESSO RÁPIDO</p>
+      <h2>Adicionar ao ecrã principal</h2>
+      <div class="install-instructions">
+        <p><strong>iPhone:</strong> abre este endereço no Safari, toca em <em>Partilhar</em> e escolhe <em>Adicionar ao ecrã principal</em>.</p>
+        <p><strong>Android:</strong> no Chrome, abre o menu <em>⋮</em> e toca em <em>Instalar aplicação</em> ou <em>Adicionar ao ecrã principal</em>.</p>
+      </div>
+      <p class="dialog-note">A instalação fica disponível depois de a aplicação estar publicada num endereço HTTPS.</p>
+    </dialog>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

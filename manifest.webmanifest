@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Turno B 2027",
+  "short_name": "Turno B",
+  "description": "Calendário anual do Turno B 2027.",
+  "lang": "pt-PT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F0F0F0",
+  "theme_color": "#47515D",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

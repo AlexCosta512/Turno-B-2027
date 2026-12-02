@@ -1,0 +1,1866 @@
+{
+  "year": 2027,
+  "shiftValues": [
+    "manha",
+    "tarde",
+    "noite",
+    "folga",
+    "ferias",
+    "reforco"
+  ],
+  "holidayIndicator": "holiday=true only when marked Feriado in the source screenshot",
+  "sources": {
+    "Janeiro": "Screenshot_20261202_200806_Work Shift Calendar.jpg",
+    "Fevereiro": "Screenshot_20261202_200809_Work Shift Calendar.jpg",
+    "Março": "Screenshot_20261202_200813_Work Shift Calendar.jpg",
+    "Abril": "Screenshot_20261202_200823_Work Shift Calendar.jpg",
+    "Maio": "Screenshot_20261202_200826_Work Shift Calendar.jpg",
+    "Junho": "Screenshot_20261202_200829_Work Shift Calendar.jpg",
+    "Julho": "Screenshot_20261202_200832_Work Shift Calendar.jpg",
+    "Agosto": "Screenshot_20261202_200845_Work Shift Calendar.jpg",
+    "Setembro": "Screenshot_20261202_200849_Work Shift Calendar.jpg",
+    "Outubro": "Screenshot_20261202_200853_Work Shift Calendar.jpg",
+    "Novembro": "Screenshot_20261202_200856_Work Shift Calendar.jpg",
+    "Dezembro": "Screenshot_20261202_200859_Work Shift Calendar.jpg"
+  },
+  "entries": [
+    {
+      "date": "2027-01-01",
+      "shift": "folga",
+      "holiday": true
+    },
+    {
+      "date": "2027-01-02",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-03",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-04",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-05",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-06",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-07",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-08",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-09",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-10",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-11",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-12",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-13",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-14",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-15",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-16",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-17",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-18",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-19",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-20",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-21",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-22",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-23",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-24",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-25",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-26",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-27",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-28",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-29",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-30",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-01-31",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-01",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-02",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-03",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-04",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-05",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-06",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-07",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-08",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-09",
+      "shift": "tarde",
+      "holiday": true
+    },
+    {
+      "date": "2027-02-10",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-11",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-12",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-13",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-14",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-15",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-16",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-17",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-18",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-19",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-20",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-21",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-22",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-23",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-24",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-25",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-26",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-27",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-02-28",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-01",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-02",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-03",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-04",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-05",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-06",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-07",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-08",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-09",
+      "shift": "reforco",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-10",
+      "shift": "reforco",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-11",
+      "shift": "reforco",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-12",
+      "shift": "reforco",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-13",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-14",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-15",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-16",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-17",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-18",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-19",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-20",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-21",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-22",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-23",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-24",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-25",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-26",
+      "shift": "noite",
+      "holiday": true
+    },
+    {
+      "date": "2027-03-27",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-28",
+      "shift": "folga",
+      "holiday": true
+    },
+    {
+      "date": "2027-03-29",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-30",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-03-31",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-01",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-02",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-03",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-04",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-05",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-06",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-07",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-08",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-09",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-10",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-11",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-12",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-13",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-14",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-15",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-16",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-17",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-18",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-19",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-20",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-21",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-22",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-23",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-24",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-25",
+      "shift": "manha",
+      "holiday": true
+    },
+    {
+      "date": "2027-04-26",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-27",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-28",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-29",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-04-30",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-01",
+      "shift": "folga",
+      "holiday": true
+    },
+    {
+      "date": "2027-05-02",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-03",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-04",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-05",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-06",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-07",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-08",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-09",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-10",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-11",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-12",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-13",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-14",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-15",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-16",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-17",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-18",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-19",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-20",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-21",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-22",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-23",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-24",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-25",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-26",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-27",
+      "shift": "tarde",
+      "holiday": true
+    },
+    {
+      "date": "2027-05-28",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-29",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-30",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-05-31",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-01",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-02",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-03",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-04",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-05",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-06",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-07",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-08",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-09",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-10",
+      "shift": "folga",
+      "holiday": true
+    },
+    {
+      "date": "2027-06-11",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-12",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-13",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-14",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-15",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-16",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-17",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-18",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-19",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-20",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-21",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-22",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-23",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-24",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-25",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-26",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-27",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-28",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-29",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-06-30",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-01",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-02",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-03",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-04",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-05",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-06",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-07",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-08",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-09",
+      "shift": "ferias",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-10",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-11",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-12",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-13",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-14",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-15",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-16",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-17",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-18",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-19",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-20",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-21",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-22",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-23",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-24",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-25",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-26",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-27",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-28",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-29",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-30",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-07-31",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-01",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-02",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-03",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-04",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-05",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-06",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-07",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-08",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-09",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-10",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-11",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-12",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-13",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-14",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-15",
+      "shift": "noite",
+      "holiday": true
+    },
+    {
+      "date": "2027-08-16",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-17",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-18",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-19",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-20",
+      "shift": "tarde",
+      "holiday": true
+    },
+    {
+      "date": "2027-08-21",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-22",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-23",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-24",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-25",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-26",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-27",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-28",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-29",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-30",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-08-31",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-01",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-02",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-03",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-04",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-05",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-06",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-07",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-08",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-09",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-10",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-11",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-12",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-13",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-14",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-15",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-16",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-17",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-18",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-19",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-20",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-21",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-22",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-23",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-24",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-25",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-26",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-27",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-28",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-29",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-09-30",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-01",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-02",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-03",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-04",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-05",
+      "shift": "folga",
+      "holiday": true
+    },
+    {
+      "date": "2027-10-06",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-07",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-08",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-09",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-10",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-11",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-12",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-13",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-14",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-15",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-16",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-17",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-18",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-19",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-20",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-21",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-22",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-23",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-24",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-25",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-26",
+      "shift": "reforco",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-27",
+      "shift": "reforco",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-28",
+      "shift": "reforco",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-29",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-30",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-10-31",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-01",
+      "shift": "tarde",
+      "holiday": true
+    },
+    {
+      "date": "2027-11-02",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-03",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-04",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-05",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-06",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-07",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-08",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-09",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-10",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-11",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-12",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-13",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-14",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-15",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-16",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-17",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-18",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-19",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-20",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-21",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-22",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-23",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-24",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-25",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-26",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-27",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-28",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-29",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-11-30",
+      "shift": "reforco",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-01",
+      "shift": "folga",
+      "holiday": true
+    },
+    {
+      "date": "2027-12-02",
+      "shift": "reforco",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-03",
+      "shift": "reforco",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-04",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-05",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-06",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-07",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-08",
+      "shift": "tarde",
+      "holiday": true
+    },
+    {
+      "date": "2027-12-09",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-10",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-11",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-12",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-13",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-14",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-15",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-16",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-17",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-18",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-19",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-20",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-21",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-22",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-23",
+      "shift": "manha",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-24",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-25",
+      "shift": "noite",
+      "holiday": true
+    },
+    {
+      "date": "2027-12-26",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-27",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-28",
+      "shift": "noite",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-29",
+      "shift": "folga",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-30",
+      "shift": "tarde",
+      "holiday": false
+    },
+    {
+      "date": "2027-12-31",
+      "shift": "tarde",
+      "holiday": false
+    }
+  ],
+  "palette": {
+    "manha": "#9BB9DF",
+    "tarde": "#4F6D91",
+    "noite": "#2D3E52",
+    "folga": "#8DC73F",
+    "ferias": "#FFF79A",
+    "reforco": "#3BB44A",
+    "feriado": "#FEF200",
+    "cabecalho": "#47515D",
+    "acento": "#01AF96",
+    "fundo": "#F0F0F0"
+  },
+  "paletteReference": "Cores amostradas diretamente das capturas de referência."
+}
